@@ -1,165 +1,83 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>For my Baby Nieza ❤️</title>
-    <style>
-        body {
-            font-family: 'Arial', sans-serif;
-            background-color: #ffeef8;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            overflow: hidden;
-            text-align: center;
-        }
+# 🌸 A Very Important Question for Nieza 🌸
 
-        .container {
-            background: white;
-            padding: 2rem;
-            border-radius: 20px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-            max-width: 400px;
-            width: 90%;
-            z-index: 10;
-        }
+## Baby Nieza... 🥺
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueGZueGZueGZueGZueGZueGZueGZueGZueGZueGZueGZuJmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZ29mJmN0PXM/3OhXBaoR1tVPW/giphy.gif" width="300" />
+  
+  <h3>Can you be my Valentine, baby Nieza? 💍✨</h3>
 
-        h1 { color: #d63384; margin-bottom: 20px; }
-        .gif-container img { width: 200px; border-radius: 10px; }
-        
-        .buttons {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-top: 20px;
-            position: relative;
-        }
+  <a href="#success">
+    <img src="https://img.shields.io/badge/YES!-💖%20I%20LOVE%20YOU-green?style=for-the-badge&logo=heart" />
+  </a>
 
-        button {
-            padding: 10px 25px;
-            font-size: 1.1rem;
-            border: none;
-            border-radius: 50px;
-            cursor: pointer;
-            transition: 0.3s;
-        }
+  <a href="#begging-zone">
+    <img src="https://img.shields.io/badge/NO-😢%20Stay%20Away-red?style=for-the-badge" />
+  </a>
+</div>
 
-        #yesBtn { background-color: #ff4d6d; color: white; }
-        #noBtn { background-color: #adb5bd; color: white; position: absolute; left: 55%; }
+---
 
-        .hidden { display: none; }
-        
-        input, select {
-            width: 80%;
-            padding: 10px;
-            margin: 10px 0;
-            border: 1px solid #ddd;
-            border-radius: 10px;
-        }
+<div id="begging-zone">
 
-        .heart {
-            position: fixed;
-            top: -10%;
-            color: #ff4d6d;
-            font-size: 20px;
-            animation: fall linear forwards;
-        }
+## 🏃‍♀️ WAIT! DON'T CLICK NO! 🏃‍♀️
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueGZueGZueGZueGZueGZueGZueGZueGZueGZueGZueGZuJmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZ29mJmN0PXM/v2pAdXmBqP0pG/giphy.gif" width="250" />
+  <p><i>*Kneels down with 1000 roses*</i> 🌹😭</p>
+  
+  <p><b>Please please please please please!</b></p>
+  
+  <p>If you're still thinking about saying no, you MUST drink this first:</p>
+  
+  <a href="#success">
+    <img src="https://img.shields.io/badge/DRINK%20LOVE%20POTION%20🧪-IT'S%20MANDATORY-purple?style=for-the-badge" />
+  </a>
+  
+  <br><br>
+  <sub>Selection options: [Please] [Pretty Please] [I'll buy you snacks] [Drink the potion]</sub>
+</div>
+</div>
 
-        @keyframes fall {
-            to { transform: translateY(110vh); }
-        }
-    </style>
-</head>
-<body>
+---
 
-    <div id="proposalSection" class="container">
-        <div class="gif-container">
-            <img id="mainGif" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHIyc3JpZzR3eHByZzR3eHByZzR3eHByZzR3eHByZzR3eHByZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif" alt="cute bear">
-        </div>
-        <h1 id="question">Can you be my Valentine, baby Nieza? 🌹</h1>
-        <div class="buttons">
-            <button id="yesBtn">YES! ❤️</button>
-            <button id="noBtn">No 🥺</button>
-        </div>
-    </div>
+<div id="success">
 
-    <div id="successSection" class="container hidden">
-        <div class="gif-container">
-            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2ZpZzR3eHByZzR3eHByZzR3eHByZzR3eHByZzR3eHByZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/L4lvB796WJitf5qV9X/giphy.gif" alt="happy dance">
-        </div>
-        <h1>YAY! I knew it! 🥰</h1>
-        <p>I can't wait to see you, Nieza!</p>
-        
-        <label>What food do you want to eat? 🍕</label>
-        <input type="text" id="food" placeholder="Your cravings here...">
-        
-        <label>What movie are we watching? 🍿</label>
-        <input type="text" id="movie" placeholder="Horror? Romance? Disney?">
-        
-        <button id="submitBtn" style="background-color: #28a745; color: white; margin-top: 10px;">Send to my Heart</button>
-    </div>
+## 🎉 YAYYYYY! SHE SAID YES! 🎉
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueGZueGZueGZueGZueGZueGZueGZueGZueGZueGZueGZuJmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZ29mJmN0PXM/142VvO5Q762TAs/giphy.gif" width="350" />
+  
+  <h3>Okay my Queen, let's plan our date! 📅</h3>
+</div>
 
-    <script>
-        const noBtn = document.getElementById('noBtn');
-        const yesBtn = document.getElementById('yesBtn');
-        const question = document.getElementById('question');
-        const mainGif = document.getElementById('mainGif');
-        const proposalSection = document.getElementById('proposalSection');
-        const successSection = document.getElementById('successSection');
+### 🍕 1. What food are we craving?
+- [ ] Sushi & Sashimi 🍣
+- [ ] Samgyupsal (Unli Meat!) 🥩
+- [ ] Italian Pasta & Pizza 🍝
+- [ ] Street food date 🍢
+- [ ] *Your specific craving:* _________________
 
-        let noCount = 0;
-        const phrases = [
-            "Are you sure?", 
-            "Really sure??", 
-            "Think again, baby...", 
-            "I'll give you chocolate! 🍫", 
-            "Pretty please? 🥺", 
-            "Nieza, don't do this to me...", 
-            "I'm gonna cry... 😭", 
-            "You're breaking my heart!"
-        ];
+### 🎬 2. What's the movie vibe?
+- [ ] Rom-Com (So we can kilig) 🍿
+- [ ] Horror (So you can hug me tight) 👻
+- [ ] Action/Marvel Marathon 🦸‍♂️
+- [ ] Crying our eyes out to a Drama 😭
 
-        // The "No" button runs away and changes text
-        noBtn.addEventListener('mouseover', () => {
-            const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
-            const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
-            noBtn.style.position = 'fixed';
-            noBtn.style.left = x + 'px';
-            noBtn.style.top = y + 'px';
-            
-            noBtn.innerText = phrases[noCount % phrases.length];
-            noCount++;
-            
-            // Make the Yes button bigger every time she tries to say no
-            let currentSize = parseFloat(window.getComputedStyle(yesBtn).fontSize);
-            yesBtn.style.fontSize = (currentSize + 5) + 'px';
-            yesBtn.style.padding = (currentSize + 5) + 'px';
-        });
+### 📹 3. On-Cam "Mas" (Rounds) 🫣
+How many rounds of "quality time" are we doing tonight?
+- [ ] Round 1: Just getting started...
+- [ ] Round 2: Okay, I see you!
+- [ ] Round 3: Still going??
+- [ ] Round ♾️: Until we fall asleep!
 
-        yesBtn.addEventListener('click', () => {
-            proposalSection.classList.add('hidden');
-            successSection.classList.remove('hidden');
-            createHearts();
-        });
+---
 
-        function createHearts() {
-            setInterval(() => {
-                const heart = document.createElement('div');
-                heart.classList.add('heart');
-                heart.innerHTML = '❤️';
-                heart.style.left = Math.random() * 100 + 'vw';
-                heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
-                document.body.appendChild(heart);
-                setTimeout(() => heart.remove(), 5000);
-            }, 300);
-        }
+## My Last Message... 💌
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueGZueGZueGZueGZueGZueGZueGZueGZueGZueGZueGZuJmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZ29mJmN0PXM/c77zH036N3064/giphy.gif" width="200" />
+  
+  <h2>iloveyousomuch my baby Nieza ❤️</h2>
+</div>
 
-        document.getElementById('submitBtn').addEventListener('click', () => {
-            alert("Perfect! I'm taking notes! See you on Valentine's Day, my love! 😍");
-        });
+</div>        });
     </script>
 </body>
 </html>
